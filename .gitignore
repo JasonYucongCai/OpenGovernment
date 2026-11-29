@@ -1,0 +1,10 @@
+# Cargo build artifacts from the service and representation crates.
+target/
+
+# rustfmt backup files.
+*.rs.bk
+
+# LLVM coverage/profiling output.
+*.profraw
+
+# Keep Cargo.lock files tracked for reproducible builds.
