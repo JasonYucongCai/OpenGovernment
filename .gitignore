@@ -8,3 +8,19 @@ target/
 *.profraw
 
 # Keep Cargo.lock files tracked for reproducible builds.
+
+# Rust runtime state.
+runtime/
+
+# Python runtime.
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment / secrets.
+.env
+.env.*
+!.env.example
